@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat&family=Open+Sans:wght@300;400&display=swap');
+
+body{
+    background-color: #F2E0BD;
+    font-family: "open sans";
+    font-size: 25px;
+}
+
+header {
+    background-image: linear-gradient(rgb(37, 0, 89), black);
+    color: white;
+    text-align: left;
+}
+
+header table{
+    border-spacing:1px;
+    width: 100%
+}
+
+table{margin-left: 10%;
+    margin-right: 10%;
+    border-spacing: 30px;
+width: 80%;}
+
+
+
+h1{font-family: Open Sans;}
+header h1 {line-height: 0px;}
+
+header h2{font-family: 'Courier New', Courier, monospace;
+font-weight: normal;}
+
+td.menu li {
+    display: inline-block;
+    border-width: 2px;
+}
+
+td.menu{
+    text-align: center; 
+    width: 80%;
+
+}
+
+.arredondar-cantos{
+    border-radius: 20px;
+}
+
+.hero-section{
+    background-color: black;
+    color: white;
+    font-family: caveat;
+    padding: 16px;
+    border-radius: 20px;
+    font-size: 15px;
+}
+
+td.hero-section a{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    font-family: "open sans";
+    font-weight: 600;
+    background-color: rgb(37, 0, 89);
+
+}
+
+td.hero-section ul{
+    text-align: left;
+}
+
+.hero-section h1{
+    color: #D59812;
+    font-family: "open Sans";
+}
+
+.guia a{
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:link{
+    color: black;
+}
+
+a:active{
+    color: blue;
+}
+
+#pagina{
+    background-color: black;
+    color: white;
+}
+
+a:visited {
+    color: black;
+}
+
+a:hover , #pagina:hover{
+        background-color: rgb(37, 0, 89);
+        color: white;
+}
+
+
+
+
+li a{   font-family: caveat;
+        padding: 0px 30px;
+        background-color: #F2E0BD;
+        border-radius: 10px;
+        font-size: 40px;
+        text-decoration: none;
+
+        
+}
+
+td.contato ul li a{
+        font-family: "open Sans";
+        padding: 0px 0px;
+        background-color: #F2E0BD;
+        font-size: 25px;
+        text-decoration: underline;
+}
+
+
+ul{
+    list-style-type: none;
+    margin:0;
+    padding:0;
+    text-align: center;
+    display: inline-block;
+}
+
+footer{
+    text-align: center;
+    background-color: white;
+}
+
+progress {
+    font-size: large;
+    white-space: nowrap;   
+}
+
+.calendario {
+    white-space: nowrap;
+}
+
+td.contato ul li  {
+    margin: 30px;
+    text-align: left;
+}
+

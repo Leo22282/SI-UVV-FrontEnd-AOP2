@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Leonardo</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        input,
+        select {
+            background-color: white;
+            width: 300px;
+            height: 30px;
+            border-radius: 10px;
+            font-weight: 300;
+            font-size: large;
+            font-family: open Sans;
+            padding-left: 10px;
+
+        }
+
+        textarea {
+            border-radius: 10px;
+            padding-left: 10px;
+            font-weight: 300;
+            font-size: large;
+            font-family: open Sans;
+        }
+
+        #Enviar {
+            text-decoration: none;
+            color: white;
+            font-size: 25px;
+            font-family: "open sans";
+            font-weight: 600;
+            background-color: rgb(37, 0, 89);
+            width: 150px;
+            height: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <table>
+            <tr>
+                <td rowspan="2"><img src="img/Face Leo.jpg" alt="face" width="120px" style="border-radius: 100px ;">
+                </td>
+                <td>
+                    <h1>Vida Financeira</h1>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <h2>&lt;Blog sobre Finanças&gt;</h2>
+                </td>
+            </tr>
+        </table>
+    </header>
+    <table>
+        <tr>
+            <td colspan="2" class="menu">
+                <ul>
+                    <li><a href=index.html>Principal</a></li>
+                    <li><a href=blog1.html>Finanças Básicas</a></li>
+                    <li><a href=blog2.html>Como Economizar Dinheiro</a></li>
+                    <li><a href=blog3.html>Dicas de Investimento</a></li>
+                    <li><a href=contato.html id="pagina">Contato</a></li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+    <main>
+        <table>
+            <tr>
+                <td>
+                    <form action="post">
+                        <select name="assunto2" id="slcassunto" required>
+                            <option value="">Selecione o Assunto</option>
+                            <option value="Site">Contratações Site</option>
+                            <option value="RS">Reclamações e Sugestões</option>
+                            <option value="Prog">Prog</option>
+                        </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="txtNome">Nome</label><br>
+                    <input type="text" name="Nome" id="txtNome" placeholder="Beltrano de Tal" required>
+
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="txtEmail">E-mail</label><br>
+                    <input type="email" name="email" id="txtEmail" placeholder="beltrano@email.com" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="txtTel">Telefone</label><br>
+                    <input type="text" name="telefone" id="txtTel" placeholder="27 99999-9999"
+                        pattern="[0-9]{2} [0-9]{5}-[0-9]{4}" required>
+
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="txtMsg">Mensagem</label> <br>
+                    <textarea name="msg" id="txtMsg" cols="50" rows="10"></textarea><br>
+                    <input type="submit" value="Enviar" id="Enviar">
+                    </form>
+                </td>
+            </tr>
+        </table>
+        <hr>
+        <table>
+            <tr>
+                <td>
+                    <h2>Outras formas de contato</h2>
+                </td>
+            </tr>
+            <tr>
+                <td class="contato">
+                    <ul>
+                        <li>Residente em Vila Velha/ES</li>
+                        <li>leo22282@gmail.com</li>
+                        <li>(27) 99999-9999</li>
+                        <li><a href="https://www.linkedin.com/in/leonardo-franklin-a7b975a4/">Linkedin</a></li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </main>
+    <footer>
+        <p>
+            Copyright &#169; 2025
+        </p>
+        <img src="img/uvv.png" width="80" alt="Logo UVV">
+    </footer>
+</body>
+
+</html>
